@@ -1,0 +1,27 @@
+{
+  "background_color": "#ffffff",
+  "description": "افتحي الرابط… في شي ينتظرك 🎂",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "🎁 مفاجأة لإستبرق",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "🎁 مفاجأة لإستبرق",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "https://limoai-collab.github.io/istabraq/og.png",
+      "type": "image/png",
+      "sizes": "1200x630",
+      "isSquare": false,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 1200,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ]
+}

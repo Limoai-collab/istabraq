@@ -1,27 +1,22 @@
 {
-  "background_color": "#ffffff",
-  "description": "افتحي الرابط… في شي ينتظرك 🎂",
-  "dir": "ltr",
+  "id": "/istabraq/",
+  "name": "إستبرق",
+  "short_name": "إستبرق",
+  "description": "هدية خاصة لإستبرق",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/istabraq/",
+  "scope": "/istabraq/",
   "display": "standalone",
-  "name": "🎁 مفاجأة لإستبرق",
-  "orientation": "any",
-  "scope": "/",
-  "short_name": "🎁 مفاجأة لإستبرق",
-  "start_url": "/",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
   "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "https://limoai-collab.github.io/istabraq/og.png",
-      "type": "image/png",
+      "src": "/istabraq/og.png",
       "sizes": "1200x630",
-      "isSquare": false,
-      "isPng": true,
-      "isWebp": false,
-      "isJpg": false,
-      "width": 1200,
-      "is512x512": false,
-      "is256x256": false,
-      "is192x192": false
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }

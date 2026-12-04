@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="/istabraq/manifest.json">
+<meta name="theme-color" content="#ffffff">
 <title>🎁 مفاجأة</title>
 <meta name="description" content="افتحي الرابط… في شي ينتظرك 🎂">
 <meta property="og:type" content="website">
@@ -582,21 +584,4 @@ if(SYNC){document.body.classList.add('adm');
   play.onclick=()=>{a2.muted=false;a2.currentTime=0;a2.play();nx.disabled=false;show()};
   nx.onclick=()=>{if(rec.length>=names.length)return;rec.push(+Math.max(0,a2.currentTime-.3).toFixed(1));show();
     if(rec.length===names.length){a2.pause();out.value=JSON.stringify(rec);out.style.display='block';cp.style.display='block'}};
-  un.onclick=()=>{rec.pop();out.style.display='none';cp.style.display='none';show()};
-  cp.onclick=()=>{out.select();try{navigator.clipboard.writeText(out.value)}catch(e){}cp.textContent='تم النسخ ✔️'};
-}
-
-/* حفظ الشهادة كصورة */
-$('cs').onclick=async()=>{
-  try{await document.fonts.load('700 30px Cairo')}catch(e){}
-  const c=document.createElement('canvas');c.width=900;c.height=620;const x=c.getContext('2d');
-  x.fillStyle='#fffaf0';x.fillRect(0,0,900,620);x.strokeStyle='#d81b60';x.lineWidth=10;x.strokeRect(24,24,852,572);x.strokeStyle='#ffd166';x.lineWidth=4;x.strokeRect(44,44,812,532);
-  x.direction='rtl';x.textAlign='center';
-  const L=(t,y,s,col)=>{x.font='700 '+s+'px Cairo,Tahoma,sans-serif';x.fillStyle=col;x.fillText(t,450,y)};
-  L('🏅 شهادة أخت العام 🏅',130,54,'#d81b60');L('تُمنح هذه الشهادة إلى',210,30,'#4a2339');L(D.name||'إستبرق',300,64,'#d81b60');
-  L('بمناسبة بلوغها التاسعة عشرة · 2007/10/31',370,28,'#4a2339');L('تقديرًا لصبرها الأسطوري على أخيها عماد 😂',440,28,'#4a2339');L('التاريخ: 2026/10/31',485,24,'#9c1346');L('التوقيع: المحاجب الوسيم عماد',545,30,'#d81b60');
-  c.toBlob(async b=>{try{const d=window.claude?await claude.use('downloads'):null;if(d)await d.save({filename:'istabraq-certificate.png',data:b});else{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='istabraq-certificate.png';a.click()}}catch(e){}});
-};
-</script>
-</body>
-</html>
+  un.onclick=()=>{rec.pop();out.style.display='none';cp.style.display='

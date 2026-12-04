@@ -13,8 +13,14 @@
   "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "/istabraq/og.png",
-      "sizes": "1200x630",
+      "src": "/istabraq/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/istabraq/icon-512.png",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     }

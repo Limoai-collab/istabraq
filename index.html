@@ -584,4 +584,17 @@ if(SYNC){document.body.classList.add('adm');
   play.onclick=()=>{a2.muted=false;a2.currentTime=0;a2.play();nx.disabled=false;show()};
   nx.onclick=()=>{if(rec.length>=names.length)return;rec.push(+Math.max(0,a2.currentTime-.3).toFixed(1));show();
     if(rec.length===names.length){a2.pause();out.value=JSON.stringify(rec);out.style.display='block';cp.style.display='block'}};
-  un.onclick=()=>{rec.pop();out.style.display='none';cp.style.display='
+  un.onclick=()=>{if(rec.length)rec.pop();show();nx.disabled=false;out.style.display='none';cp.style.display='none'};
+  cp.onclick=async()=>{out.focus();out.select();try{await navigator.clipboard.writeText(out.value);cp.textContent='تم النسخ ✔️'}catch(e){document.execCommand('copy');cp.textContent='تم النسخ ✔️'}};
+}
+
+/* تسجيل Service Worker لتفعيل التثبيت والعمل الأساسي دون اتصال */
+if('serviceWorker' in navigator){
+  window.addEventListener('load',()=>{
+    navigator.serviceWorker.register('/istabraq/sw.js',{scope:'/istabraq/'})
+      .catch(err=>console.error('Service Worker registration failed:',err));
+  });
+}
+</script>
+</body>
+</html>
